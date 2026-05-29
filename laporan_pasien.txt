@@ -1,0 +1,6 @@
+Nomor antrian : 1
+Nama : Amin Abdurrahman
+Umur : 20
+Keluhan : Badan lemas, mual, demam tinggi
+Poli : IGD
+------------------
